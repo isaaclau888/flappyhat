@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cw0xo6f7rvnbo"]
 
-[ext_resource type="Texture2D" uid="uid://05el1jo2rr8m" path="res://flappy_bird_assets/bg.png" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://de5kxj6p6han4" path="res://flappy_bird_assets/bg.png" id="1_o5qli"]
 [ext_resource type="Script" uid="uid://br5whdjb2okb5" path="res://scripts/main.gd" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://1iieoy4miyio" path="res://scenes/pipe.tscn" id="2_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://d0qrymvohw433" path="res://scenes/bird.tscn" id="3_jyhfs"]
@@ -12,6 +12,8 @@ script = ExtResource("1_sugp2")
 pipe_scene = ExtResource("2_tbgi4")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=881363854]
+position = Vector2(0, -186.92058)
+scale = Vector2(1.111111, 1.4945849)
 texture = ExtResource("1_o5qli")
 offset = Vector2(432, 384)
 

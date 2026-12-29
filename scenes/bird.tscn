@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d0qrymvohw433"]
 
 [ext_resource type="Script" uid="uid://bln3wslqt1caq" path="res://scripts/bird.gd" id="1_3po83"]
-[ext_resource type="Texture2D" uid="uid://ct4u83tlkgdpd" path="res://flappy_bird_assets/santa.png" id="2_3po83"]
+[ext_resource type="Texture2D" uid="uid://dw40os7tx4own" path="res://flappy_bird_assets/hat.png" id="2_3po83"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_of06x"]
 animations = [{

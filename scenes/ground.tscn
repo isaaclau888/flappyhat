@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://kfkab5uxoaci"]
 
 [ext_resource type="Script" uid="uid://c35fjlr0x4uox" path="res://scripts/ground.gd" id="1_mi8v4"]
-[ext_resource type="Texture2D" uid="uid://f467gl3nw54v" path="res://flappy_bird_assets/ground.png" id="1_pybca"]
+[ext_resource type="Texture2D" uid="uid://ckyggmocnkqpi" path="res://flappy_bird_assets/ground.png" id="1_pybca"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lv0v5"]
 size = Vector2(1733, 165)
@@ -12,6 +12,8 @@ position = Vector2(0, 852)
 script = ExtResource("1_mi8v4")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2015833700]
+position = Vector2(-1998.5873, -260.5)
+scale = Vector2(3.277879, 1.2803571)
 texture = ExtResource("1_pybca")
 offset = Vector2(864, 0)
 
